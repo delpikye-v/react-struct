@@ -1,0 +1,85 @@
+{
+  "name": "@delpi/react-struct-z",
+  "version": "1.0.0-alz",
+  "description": "React-oriented modular framework for intent-driven orchestration, reactive store, effects, and DI-enabled modules",
+  "license": "MIT",
+  "author": "Delpi.Kye",
+  "type": "module",
+  "sideEffects": false,
+  "main": "build/index.cjs.js",
+  "module": "build/index.esm.js",
+  "types": "build/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./build/index.d.ts",
+      "import": "./build/index.esm.js",
+      "require": "./build/index.cjs.js"
+    }
+  },
+  "files": [
+    "build"
+  ],
+  "scripts": {
+    "clean": "rimraf build",
+    "build": "rollup -c",
+    "cb": "npm run clean && npm run build",
+    "prepublishOnly": "npm run cb"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/delpikye-v/react-struct.git"
+  },
+  "homepage": "https://github.com/delpikye-v/react-struct#readme",
+  "bugs": {
+    "url": "https://github.com/delpikye-v/react-struct/issues"
+  },
+  "keywords": [
+    "react",
+    "react-framework",
+    "intent",
+    "intent-engine",
+    "orchestration",
+    "modular",
+    "module-system",
+    "computed-graph",
+    "state-engine",
+    "effect-pipeline",
+    "di-container",
+    "plugin-system",
+    "side-effects",
+    "async-flow",
+    "reactive-store",
+    "ddd",
+    "hexagonal",
+    "frontend-architecture"
+  ],
+  "devDependencies": {
+    "@rollup/plugin-commonjs": "^25.0.0",
+    "@rollup/plugin-node-resolve": "^15.2.3",
+    "@rollup/plugin-terser": "^0.4.4",
+
+    "rollup": "^4.9.6",
+    "rollup-plugin-typescript2": "^0.36.0",
+
+    "typescript": "^5.3.3",
+    "tslib": "^2.6.2",
+    "rimraf": "^5.0.5",
+
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "@types/react": "^18.2.45",
+    "@types/react-dom": "^18.2.18"
+  },
+
+  "peerDependencies": {
+    "react": ">=16.8",
+    "react-dom": ">=16.8"
+  },
+
+  "dependencies": {
+    "reflect-metadata": "^0.1.13"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
